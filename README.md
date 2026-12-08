@@ -1,1 +1,2 @@
-# cloud-saas-lab
+# Cloud-Saas-Lab
+Experiment with public SaaS.
